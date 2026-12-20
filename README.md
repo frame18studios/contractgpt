@@ -41,7 +41,7 @@ Question ─► TF-IDF retrieval of clauses ─► "Q: ... C: ... A:" ─► gen
 | Span extractor | 0.03 | 0.085 |
 | Extractive TF-IDF baseline | 0.00 | 0.285 |
 
-Retrieval recall@3: 0.47. Full analysis in `report/report.pdf`.
+Retrieval recall@3: 0.47. Full analysis in `report.pdf`.
 
 ## Quickstart
 
@@ -91,5 +91,5 @@ python evaluate.py                    # EM / F1 on the CUAD test split
 │   └── evaluation/         # EM/F1 and retrieval metrics
 ├── data/                   # dataset samples
 ├── notebooks/              # experiments and charts
-└── report/                 # final report PDF
+└── report.pdf              # final project report
 ```
