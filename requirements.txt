@@ -1,0 +1,26 @@
+# Core
+torch
+scikit-learn
+scipy
+
+# Document ingestion
+pypdf
+pdfplumber
+python-docx
+
+# App / UI
+streamlit
+
+# Data & visualization
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+
+# Dev
+pytest
+tqdm
+
+# Note: for an NVIDIA GPU install the CUDA build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128

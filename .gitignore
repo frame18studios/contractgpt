@@ -1,0 +1,28 @@
+# Environments
+.venv/
+env/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data (full CUAD download stays local; samples are committed)
+data/cuad_full/
+data/raw/
+
+# Models / indexes
+artifacts/pretrained.pt
+artifacts/span_model.pt
+indexes/
+*.faiss
+*.pkl
+
+# App
+.streamlit/secrets.toml
+.env
+
+# Logs
+*.log

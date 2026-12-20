@@ -1,0 +1,718 @@
+{
+  "n": 100,
+  "retrieval_recall": 0.47,
+  "contract_gpt": {
+    "em": 0.0,
+    "f1": 0.17409849573531327
+  },
+  "span_extractor": {
+    "em": 0.0,
+    "f1": 0.0
+  },
+  "extractive_baseline": {
+    "em": 0.0,
+    "f1": 0.2850421924169925
+  },
+  "per_question": [
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "SUPPLY CONTRACT",
+      "gpt": "This Agreement shall be governed by the laws of the State of California without regard to the conflicts of laws provisions of the State",
+      "span": "",
+      "baseline": "The Contract becomes effective after signed by both parties. The Contract is valid for 5 years, beginning from and ended on . letter of the Contract No., commodity, invoiced value and date of dispatch for the Buyers."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "The seller:",
+      "gpt": "GAL Corporation",
+      "span": "",
+      "baseline": "The Contract becomes effective after signed by both parties. : The seller: ADD: The Contract is concluded and signed by the Buyer and Seller on , in Hong Kong. (2) Final acceptance certificate signed by the Buyer and the Seller."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "The Contract is valid for 5 years, beginning from and ended on .",
+      "gpt": "The initial term of this Agreement is the exclusive license to the Seller and the Parties agree that the terms of this Agreement.",
+      "span": "",
+      "baseline": "letter of the Contract No., commodity, invoiced value and date of dispatch for the Buyers. The sellers shall, immediately after dispatch of the goods, advise the Buyers by cable/letter of the Contract No., commodity, invoiced value and date o Exhibit 10.16 SUPPLY CONTRACT Contract No: Date: The buyer/End-User: Shenzhen LOHAS Supply Chain Management Co., Ltd."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its",
+      "span": "",
+      "baseline": "Law application It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods. GOODS AND COUNTRY OF ORIGIN: 4. yer entrust the entrusted party issued orders, the product delivery and payment has the force of law."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Warranty Duration\" that should be reviewed by a lawyer. Details: What is the duration of any\u00a0 warranty against defects or errors in technology, products, or services\u00a0 provided under the contract?",
+      "gold": "Within 7 days after the arrival of the goods at destination, should the quality, specification, or quantity be found not in conformity with the stipulations of the Contract except those claims for which the insurance company or the owners of the vessel are liable, the Buyers, on the strength of the Inspection Certificate issued by the China Commodity Inspection Bureau, have the right to claim for replacement with new goods, or for compensation, and all the expenses (such as inspection charges, freight for returning the goods and for sending the replacement, insurance premium, storage and loading and unloading charges etc.) shall be borne by the Sellers.",
+      "gpt": "The cost of the Products will be borne by the parties in accordance with the terms of this Agreement.",
+      "span": "",
+      "baseline": "(4) Certificate of Quality and Quantity in 1 original issued by the agriculture products base. The Contract becomes effective after signed by both parties. The Contract is valid for 5 years, beginning from and ended on ."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+      "gold": "To be covered by the Seller for 110% invoice value against All Risks and War Risk.",
+      "gpt": "The cost of the Products shall be borne by the cost of the audit and audit shall be borne by the parties.",
+      "span": "",
+      "baseline": "(5) One copy of insurance coverage (6) Copy of cable/letter to the transportation department of Buyer advising of particulars as to shipment immediately after shipment is made. yer entrust the entrusted party issued orders, the product delivery and payment has the force of law. CLAIMS: Within 7 days after the arrival of the goods at destination, should the quality, specification, or quantity be found not in conformity with the stipulations of the Contract except those claims for which the insurance company or the owners of the vessel are liable, the Buyers, on the strength of the Inspection Certificate issued by the China Commodity Inspection Bureau, have the right to claim for replacement with new goods, or for compensation, and a"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "WEB SITE HOSTING AGREEMENT",
+      "gpt": "The term of this Agreement shall be governed by and construed in accordance with the laws of the other parties.",
+      "span": "",
+      "baseline": "i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees. The term \"Hosting Computer\" shall mean the computer system and related equipment on which the Hosted Site exists. The Customer agrees to indemnify and hold harmless i-on, against any lawsuits, claims, damages, or liabilities (or actions or proceedings in respect thereof) to which i-on may become subject related to or arising out of Customer's use of i-on's services, and will reimburse i-on for all legal and other expenses, including attorney's fees, incurred in connection with investigating, defending, or settling any such loss, claim, damage, liability, action, or proceeding whether or not in connection with pending or threatened litigation in which i-on is a party."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "Centrack International",
+      "gpt": "Customer",
+      "span": "",
+      "baseline": "authored by Imaginet and/or other third parties. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees. No waiver of any provision of this Agreement or any rights or obligations of either party hereunder shall be effective, except pursuant to a written instrument signed by the party or parties waiving compliance, and any such waiver shall be effective only in the specific instance and for the specific purpose stated in such writing."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "6th day of April, 1999",
+      "gpt": "The term of this Agreement shall be governed by and construed in accordance with the laws of the State of California without regard.",
+      "span": "",
+      "baseline": "IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first set forth above. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees. hosted by i-on under the terms and conditions of this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the Customer and the Customer Agreement of the Customer.",
+      "span": "",
+      "baseline": "IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first set forth above. No waiver of any provision of this Agreement or any rights or obligations of either party hereunder shall be effective, except pursuant to a written instrument signed by the party or parties waiving compliance, and any such waiver shall be effective only in the specific instance and for the specific purpose stated in such writing. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof.",
+      "gpt": "The term of this Agreement shall commence on the Effective Date and shall continue for a period of five (5) years thereafter.",
+      "span": "",
+      "baseline": "IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first set forth above. 4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Renewal Term\" that should be reviewed by a lawyer. Details: What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+      "gold": "Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+      "gpt": "This Agreement shall be effective as of the date of termination of this Agreement and shall continue for a period of five (5)",
+      "span": "",
+      "baseline": "4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term. The term \"Hosting Computer\" shall mean the computer system and related equipment on which the Hosted Site exists. The term \"Hosted Site\" shall mean the Web site of the Customer that is hosted by i-on under the terms and conditions of this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Notice Period To Terminate Renewal\" that should be reviewed by a lawyer. Details: What is the notice period required to terminate renewal?",
+      "gold": "Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+      "gpt": "This Agreement shall be effective on the date of termination or termination of this Agreement and shall continue for a period of five years",
+      "span": "",
+      "baseline": "4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term. Either party may terminate this Agreement without cause at any time effective upon thirty (30) days' written notice. The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida.",
+      "gpt": "This Customer and its successors and assigns shall be governed by and construed in accordance with the laws of the State of California.",
+      "span": "",
+      "baseline": "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida. Transmission or storage of any information, data, or material in violation of United States or state regulation or law is prohibited, including but not limited to, material protected by copyright, trademark, trade secret, or any other statute. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+      "gold": "Either party may terminate this Agreement without cause at any time effective upon thirty (30) days' written notice.",
+      "gpt": "This Agreement shall be effective as of the Effective Date and shall continue for a period of five (5) years from the date",
+      "span": "",
+      "baseline": "Either party may terminate this Agreement without cause at any time effective upon thirty (30) days' written notice. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees. This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+      "gold": "i-on will not be liable under any circumstances for any lost profits or other consequential damages, even if i-on has been advised as to the possibility of such damages. i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees.",
+      "gpt": "The term of this Agreement shall be for a period of five (5) years thereafter unless terminated earlier in accordance with the provisions",
+      "span": "",
+      "baseline": "LIMITATION OF LIABILITY i-on's liability for damages to the Customer for any cause whatsoever, regardless of the form of action, and whether in contract or in tort, including negligence, shall be limited to one (1) month's fees and the remaining portion of any prepaid fees. The Customer agrees to indemnify and hold harmless i-on, against any lawsuits, claims, damages, or liabilities (or actions or proceedings in respect thereof) to which i-on may become subject related to or arising out of Customer's use of i-on's services, and will reimburse i-on for all legal and other expenses, including attorney's fees, incurred in connection with investigating, defending, or settling any such loss, claim, damage, liability, action, or proceeding whether or not in connection with pending or threatened litigation in which i-on is a party."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "CO-PROMOTION AGREEMENT",
+      "gpt": "\"Affiliate\" shall mean the business day of the last day of the voting voting interests of the other Party (the \"Change\")",
+      "span": "",
+      "baseline": "Except to Affiliates of Valeant, Valeant shall not subcontract the Valeant Activities with any Third Party (including any contract sales force). ter) (the \"Quarterly Average Sales Force Size\"), and (ii) the aggregate actual number of Details for the Product made by its Sales Representatives during such Calendar Quarter, and the number of Details broken down by the name of the Target Professionals,. A Person shall be deemed to control another Person if such Person possesses the power to direct or cause the direction of the management, business and policies of such Person, whether through the ownership of fifty percent (50%) or more (or such lesser percentage which is the maximum allowed to be owned by a foreign corporation in a particular jurisdiction) of the voting securities of such Person, by contract or otherwise."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "Dova",
+      "gpt": "The Parties agree that the Parties shall be a minimum of (a) the Minimum Minimum Revenue of the Product in the Territory.",
+      "span": "",
+      "baseline": "The Parties agree that these institutional account managers shall not be required to achieve any minimum number of Details. The Parties agree that such team may be added or removed by the mutual written agreement of the Parties without the need to amend this Agreement in accordance with Section 13.8. Through the JSC, the Parties shall agree on a mutually acceptable form of Detail Report."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "September 26, 2018",
+      "gpt": "The term of this Agreement shall be effective on the Effective Date and shall continue for a period of five (5) years.",
+      "span": "",
+      "baseline": "If this Agreement terminates or expires during a Calendar Quarter, the promotion fee payable to Valeant under Section 6.1 will be calculated only on the Net Sales that occurred during such Calendar Quarter prior to the effective date of such termination or expiration. Except to Affiliates of Valeant, Valeant shall not subcontract the Valeant Activities with any Third Party (including any contract sales force). 1.4 \"Agreement\" shall have the meaning set forth in the preamble to this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "September 26, 2018",
+      "gpt": "The term of this Agreement shall commence on the Effective Date and shall continue for a period of one year thereafter (the \"Initial",
+      "span": "",
+      "baseline": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\"). 1.9 \"Calendar Quarter\" shall mean each successive period of three (3) calendar months commencing on January 1, April 1, July 1 and October 1, except that the first Calendar Quarter of the Term shall commence on the Effective Date and end on the day immediately prior to the first to occur of January 1, April 1, July 1 or October 1 after the Effective Date, and the last Calendar Quarter shall end on the last day of the Term. 1.10 \"Calendar Year\" shall mean each successive period of twelve (12) months commencing on January 1 and ending on December 31, except that the first Calendar Year of the Term shall commence on the Effective Date and end on December 31 of the year in which the Effective Date occurs, and the last Calendar Year of the Term shall commence on January 1 of the year in which the Term ends and end on the last day of the Term."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\").",
+      "gpt": "This Agreement shall commence on the Effective Date and shall continue in effect for a period of five (5) years (the \"Initial",
+      "span": "",
+      "baseline": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\"). If this Agreement terminates or expires during a Calendar Quarter, the promotion fee payable to Valeant under Section 6.1 will be calculated only on the Net Sales that occurred during such Calendar Quarter prior to the effective date of such termination or expiration. (c) Promptly after the Effective Date, the Parties will collaborate to plan and schedule training for the Sales Representatives at a mutually acceptable time(s) and date(s), including a launch meeting for the Sales Representatives at a mutually acceptable location."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to its conflicts",
+      "span": "",
+      "baseline": "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof. protection and deceptive trade practices, including any state anti-kickback/fraud and abuse related laws, all as amended from time to time. n gifts to physicians, generally accepted standards of good clinical practices adopted by current FDA regulations, as well as any state laws and regulations (i) impacting the promotion of pharmaceutical products, (ii) governing the provision of meals and other gifts to medical professionals, including pharmacists, or (iii) governing consumer"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+      "gold": "[***], neither Valeant nor its Affiliates shall, directly or indirectly, [***] in the Territory other than the Product; provided that if the Agreement is terminated by Dova pursuant to [***], then any Tail Period shall be immediately terminated if either Valeant or any of its Affiliates, directly or indirectly, [***] in the Territory other than the Product during such Tail Period.",
+      "gpt": "The Parties shall have the right to assign or transfer any of its rights or obligations hereunder to any third party without the prior",
+      "span": "",
+      "baseline": "10.2.9 it is not a party to any agreement or arrangement with any Third Party or under any obligation or restriction agreement (including any outstanding order, judgment or decree of any court or administrative agency) which in any way limits or conflicts with its ability to execute and deliver this Agreement and to fulfill any of its obligations under this Agreement; 10.1.12 it is not a party to any agreement or arrangement with any Third Party or under any obligation or restriction agreement (including any outstanding order, judgment or decree of any court or administrative agency) which in any way limits or conflicts with its ability to execute and deliver this Agreement and to fulfill any of its obligations under this Agreement; For clarity, except as provided in Sections 2.1 or 2.4, Valeant shall not acquire any license or other intellectual property interest, by implication or otherwise, in any technology, Know-How or other intellectual property owned or controlled by Dova or any of its Affiliates, and Dova is not providing any such technology, Know-How or other intellectual property, or any assistance related thereto, to Valeant for any use other than for the mutual benefit of the Parties as expressly contemplated hereby."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+      "gold": "During the Term, subject to the terms and conditions of this Agreement, Dova hereby grants to Valeant the right, on a co-exclusive basis (solely with Dova and its Affiliates), to Detail and promote the Product in the Specialty in the Territory in the Field, and to conduct the Valeant Activities and the activities of the institutional account management team (pursuant to and subject to the terms of Section 4.1.5) for the Product in the Territory in the Field in accordance with the terms and conditions of this Agreement.",
+      "gpt": "Each Party shall have the right to use and distribute the Products in connection with the Products and the Products in the Territory.",
+      "span": "",
+      "baseline": "4.2.1 Detail Requirements. relating to the making of any commitment by Dova or its agents to any Third Party in violation of terms of this or any other provision of this Agreement For clarity, except as provided in Sections 2.1 or 2.4, Valeant shall not acquire any license or other intellectual property interest, by implication or otherwise, in any technology, Know-How or other intellectual property owned or controlled by Dova or any of its Affiliates, and Dova is not providing any such technology, Know-How or other intellectual property, or any assistance related thereto, to Valeant for any use other than for the mutual benefit of the Parties as expressly contemplated hereby."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Competitive Restriction Exception\" that should be reviewed by a lawyer. Details: This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above.",
+      "gold": "Notwithstanding anything to the contrary, in no event shall the restrictions set forth in this Section 2.3.2 apply to [***].",
+      "gpt": "Each Party shall have the right to terminate this Agreement for any reason upon [***] prior written notice of the other.",
+      "span": "",
+      "baseline": "2.3.2 Non-Solicitation. [***], neither Valeant nor Dova (nor any of their respective Affiliates) shall directly or indirectly solicit for hire or employee as an employee, consultant or otherwise any of the other Party's professional personnel who have had direct involvement with the JSC, with the Valeant Activities under this Agreement (which, in the case of Valeant, includes the Field Force Personnel) or with Dova's commercialization activities for the Product, without the other Party's prior written consent. 10.4.1 Initial Orders to Non-Retail Institutions."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"No-Solicit Of Employees\" that should be reviewed by a lawyer. Details: Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?",
+      "gold": "[***], neither Valeant nor Dova (nor any of their respective Affiliates) shall directly or indirectly solicit for hire or employee as an employee, consultant or otherwise any of the other Party's professional personnel who have had direct involvement with the JSC, with the Valeant Activities under this Agreement (which, in the case of Valeant, includes the Field Force Personnel) or with Dova's commercialization activities for the Product, without the other Party's prior written consent.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware without regard to its conflicts.",
+      "span": "",
+      "baseline": "NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN (OTHER THAN AS SET FORTH IN THE SECOND SENTENCE OF THIS SECTION 11.4), IN NO EVENT SHALL DOVA (OR ITS AFFILIATES) OR VALEANT (OR ITS AFFILIATES) BE LIABLE TO THE OTHER OR ANY OF THE OTHER PARTY'S AFFILIATES FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES (INCLUDING LOST PROFITS) SUFFERED OR INCURRED BY SUCH OTHER PARTY OR ITS AFFILIATES THAT ARISE OUT OF OR RELATE TO THIS AGREEMENT OR IN CONNECTION WITH A BREACH OR ALLEGED BREACH OF THIS AGREEMENT, WHETHER IN CONTRACT, TORT, STRICT LIABILITY OR OTHERWISE, AND REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES. counterparty to each of the Third Party Agreements has not exercised or, to the knowledge of Dova, threatened in writing to exercise any termination right with respect to the applicable Third Party Agreement. Dova or its Affiliate, as applicable, and to the knowledge of Dova, the applicable counterparty thereto, are not in material breach of or default under either of the Third Party Agreements."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+      "gold": "Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); [***].",
+      "gpt": "In the event of termination of this Agreement or any reason of the Term of this Agreement (or any reason of its rights",
+      "span": "",
+      "baseline": "12.3.1 Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); 12.2 Early Termination for Cause. From time to time, each Party may change its Senior Officer by giving written notice to the other Party."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Change Of Control\" that should be reviewed by a lawyer. Details: Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+      "gold": "Notwithstanding the foregoing, (a) either Party may, without the other Party's consent, assign this Agreement and its rights and obligations hereunder in whole or in part to an Affiliate; and (b) Dova may assign this Agreement to a successor in interest in connection with the sale or other transfer of all or substantially all of Dova's assets or rights relating to the Product; provided that such assignee shall remain subject to all of the terms and conditions hereof in all respects and shall assume all obligations of Dova hereunder whether accruing before or after such assignment.",
+      "gpt": "Neither Party may assign this Agreement without the prior written consent of the other Party.",
+      "span": "",
+      "baseline": "and (b) Dova may assign this Agreement to a successor in interest in connection with the sale or other transfer of all or substantially all of Dova's assets or rights relating to the Product; provided that a merger, sale of stock or comparable transaction shall not constitute an assignment. counterparty to each of the Third Party Agreements has not exercised or, to the knowledge of Dova, threatened in writing to exercise any termination right with respect to the applicable Third Party Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": "Any attempted assignment not in accordance with this Section 13.2 shall be void.",
+      "gpt": "Neither Party may assign this Agreement without the prior written consent of the other Party, which consent may be unreasonably withheld.",
+      "span": "",
+      "baseline": "Except as provided in this Section 13.2, this Agreement may not be assigned or otherwise transferred, nor may any rights or obligations hereunder be assigned or transferred, by either Party, without the written consent of the other Party (such consent not to be unreasonably withheld); In the event either Party desires to make such an assignment or other transfer of this Agreement or any rights or obligations hereunder, such Party shall deliver a written notice to the other Party requesting the other Party's written consent in accordance with this Section 13.2, and the other Party shall provide such Party written notice of its determination whether to provide such written consent within [***] following its receipt of such written notice from such Party. g the foregoing, (a) either Party may, without the other Party's consent, assign this Agreement and its rights and obligations hereunder in whole or in part to an Affiliate;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Revenue/Profit Sharing\" that should be reviewed by a lawyer. Details: Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+      "gold": "If the aggregate actual number of Details for the Product made by the Sales Representatives for a Calendar Quarter is less than the Quarterly Minimum Details for such Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicable Percentage for such Calendar Quarter shall be reduced to a new percentage equal to [***].",
+      "gpt": "The other Party shall have the right to terminate this Agreement for any reason upon thirty (30) days prior written notice to the",
+      "span": "",
+      "baseline": "Notwithstanding the foregoing, in the event a Party is required to make a disclosure of the other Party's Confidential Information pursuant to Section 9.1.2(a) or 9.1.2(c), such Party shall, if permitted, promptly notify the other Party of such required disclosure and shall use reasonable efforts to assist the other Party (at the other Party's cost) in obtaining, a protective order preventing or limiting the required disclosure. surance, life insurance, severance or termination of employment benefits, pension or profit-sharing benefits and disability benefits), payroll-related taxes or withholdings, or any governmental charges or benefits (including unemployment and disability insurance contributions or benefits and workmen's compensation contributions or benefits) that may be imposed upon or be related to the performance by Valeant or such individuals of this Agreement, all of which shall be the sole responsibility of Valeant, even if it is subsequently determined by any Governmental Authority that any such individual may be an employee or a common law employee of Dova or any of its Affiliates or is otherwise entitled to such payments and benefits. For greater certainty, if, under Dova's agreement with Dova's Third Party Data Source, Dova is entitled to a certain number of investigations at no additional cost, and such investigations requested by Valeant causes Dova to incur additional costs that it would not have, but for such investigations requested by Valeant, then Valeant shall still be required to share in any costs of investigations (pursuant to Dova's Third Party Data Source's standard rates) that would otherwise be a no-cost investigations."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Minimum Commitment\" that should be reviewed by a lawyer. Details: Is there a minimum order size or minimum amount or units per-time period that one party must buy from the counterparty under the contract?",
+      "gold": "Without limiting the generality of the foregoing, [***]) and continuing throughout the remainder of the Term, Valeant shall maintain at least one hundred (100) Sales Representatives with responsibility to Detail the Product in the Specialty in the Territory.",
+      "gpt": "The Parties agree that the Parties shall be a minimum of [***] of the Minimum Minimum Net Sales of the Parties.",
+      "span": "",
+      "baseline": "agers shall not be counted for purposes of determining the Quarterly Average Sales Force Size or the Quarterly Minimum Details. 1.50 \"Quarterly Minimum Details\" for an applicable Calendar Quarter shall mean [***]. 12.2.3 by Dova if the aggregate actual number of Details for the Product made by the Sales Representatives for a Calendar Quarter is less than the Quarterly Minimum Details for [***] consecutive Calendar Quarters, upon [***] written notice to Valeant, such notice to be delivered no less than [***] following the end of the last consecutive Calendar Quarter in which the actual Details are less than the Quarterly Minimum Details;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+      "gold": "The ownership, and all goodwill from the use, of any Dova Trademarks and Copyrights shall at all times vest in and inure to the benefit of Dova, and Valeant shall assign, and hereby does assign, any rights it may have in the foregoing to Dova.",
+      "gpt": "Subject to the terms and conditions of this Agreement, the Parties hereby grants to the other Party a non-exclusive, non-transferable.",
+      "span": "",
+      "baseline": "8.1 Ownership of Intellectual Property. ARTICLE 8  INTELLECTUAL PROPERTY For clarity, the Parties hereby agree and acknowledge that to the extent that either Party hereto has disclosed, or in the future discloses, to the other Party any Know-How or other intellectual property of such Party or its Affiliates pursuant to this Agreement, the other Party shall not acquire any ownership rights in such Know-How or other intellectual property by virtue of this Agreement or otherwise, and as between the Parties, all ownership rights therein shall remain with the disclosing Party (or its Affiliate)."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: Does the contract contain a license granted by one party to its counterparty?",
+      "gold": "Valeant shall have the non-exclusive right to use the Dova Trademarks and Copyrights solely on Product Materials in order to perform the Valeant Activities and solely in accordance with the terms and conditions of this Agreement.",
+      "gpt": "The license granted to the Parties under this Agreement shall be governed by, and construed in accordance with, the terms of this Agreement",
+      "span": "",
+      "baseline": "Except to Affiliates of Valeant, Valeant shall not subcontract the Valeant Activities with any Third Party (including any contract sales force). counterparty to each of the Third Party Agreements has not exercised or, to the knowledge of Dova, threatened in writing to exercise any termination right with respect to the applicable Third Party Agreement. [***], Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non- exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection with"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Transferable License\" that should be reviewed by a lawyer. Details: Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+      "gold": "Except to Affiliates of Valeant, Valeant's rights and obligations under this Section 2.1 are non-transferable, non-assignable, and non-delegable.",
+      "gpt": "Each Party shall have the right to assign or otherwise transfer any of its rights and obligations under this Agreement to any third party",
+      "span": "",
+      "baseline": "[***], Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non- exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection with Except to Affiliates of Valeant, Valeant's rights and obligations under this Section 2.1 are non-transferable, non-assignable, and non-delegable. THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensee\" that should be reviewed by a lawyer. Details: Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor?",
+      "gold": "[***], Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non- exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection with Dova's promotion or other commercialization of the Product in the Territory.",
+      "gpt": "Subject to the terms and conditions of this Agreement, the license granted to the Parties hereunder shall be free from the right to",
+      "span": "",
+      "baseline": "Except to Affiliates of Valeant, Valeant shall not subcontract the Valeant Activities with any Third Party (including any contract sales force). [***], Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non- exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection with For clarity, except as provided in Sections 2.1 or 2.4, Valeant shall not acquire any license or other intellectual property interest, by implication or otherwise, in any technology, Know-How or other intellectual property owned or controlled by Dova or any of its Affiliates, and Dova is not providing any such technology, Know-How or other intellectual property, or any assistance related thereto, to Valeant for any use other than for the mutual benefit of the Parties as expressly contemplated hereby."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Audit Rights\" that should be reviewed by a lawyer. Details: Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+      "gold": "Dova shall bear the out-of-pocket costs and expenses incurred by the Parties in connection with any such inspection or audit, unless the audit shows an undisputed over- payment for that audited period in excess of [***] of the amounts properly determined, in which case, Valeant shall reimburse Dova for its audit fees and reasonable out-of-pocket expenses in connection with said audit, which reimbursement shall be due and payable within [***] of receiving appropriate invoices and other support for such audit-related costs.",
+      "gpt": "Each Party shall maintain and maintain books and records of the other Party in connection with the performance of the Agreement and the books",
+      "span": "",
+      "baseline": "ARTICLE 7  AUDIT RIGHTS Each Party shall maintain complete and accurate books and records in sufficient detail, in accordance with GAAP (to the extent applicable and in accordance with the Agreement) and all Applicable Law, to enable verification of the performance of such Party's obligations under this Agreement and any payments due to a Party under this Agreement. For purposes of clarity, any such inspection or audit described in this Section 7.3 shall be limited to only those books and records of Valeant that are applicable to Valeant's performance of its obligations under this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Uncapped Liability\" that should be reviewed by a lawyer. Details: Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+      "gold": "THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE OBLIGATIONS IN ARTICLE 9.",
+      "gpt": "EXCEPT FOR THE OTHER PARTY IN NO EVENT SHALL BE LIABLE TO ANY SPECIAL, INCIDENTAL, INCIDENTAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OR WHETHER",
+      "span": "",
+      "baseline": "VAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE OBLIGATIONS IN ARTICLE 9. Indemnified Party from all liability in respect of such Claim). THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+      "gold": "NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN (OTHER THAN AS SET FORTH IN THE SECOND SENTENCE OF THIS SECTION 11.4), IN NO EVENT SHALL DOVA (OR ITS AFFILIATES) OR VALEANT (OR ITS AFFILIATES) BE LIABLE TO THE OTHER OR ANY OF THE OTHER PARTY'S AFFILIATES FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES (INCLUDING LOST PROFITS) SUFFERED OR INCURRED BY SUCH OTHER PARTY OR ITS AFFILIATES THAT ARISE OUT OF OR RELATE TO THIS AGREEMENT OR IN CONNECTION WITH A BREACH OR ALLEGED BREACH OF THIS AGREEMENT, WHETHER IN CONTRACT, TORT, STRICT LIABILITY OR OTHERWISE, AND REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES.",
+      "gpt": "EXCEPT FOR THE OTHER PARTY'S LIABILITY OF THE OTHER PARTY FOR ANY SPECIAL, INCIDENTAL, INCIDENTAL, OR INCIDENTAL, INCIDENTAL, PUNITIVE OR",
+      "span": "",
+      "baseline": "11.4 Limitation of Liability. NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN (OTHER THAN AS SET FORTH IN THE SECOND SENTENCE OF THIS SECTION 11.4), IN NO EVENT SHALL DOVA (OR ITS AFFILIATES) OR VALEANT (OR ITS AFFILIATES) BE LIABLE TO THE OTHER OR ANY OF THE OTHER PARTY'S AFFILIATES FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES (INCLUDING LOST PROFITS) SUFFERED OR INCURRED BY SUCH OTHER PARTY OR ITS AFFILIATES THAT ARISE OUT OF OR RELATE TO THIS AGREEMENT OR IN CONNECTION WITH A BREACH OR ALLEGED BREACH OF THIS AGREEMENT, WHETHER IN CONTRACT, TORT, STRICT LIABILITY OR OTHERWISE, AND REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES. THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Details: Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+      "gold": "Solely in the event that Dova has terminated this Agreement pursuant to Section 12.3.1 and notwithstanding anything else herein, in consideration of the promotion services performed by Valeant during the Term, with respect to the Tail Period, Dova shall make payments to Valeant in an amount equal to [***] of the amounts that would have been payable by Dova to Valeant with respect to such Tail Period pursuant to Section 6.1 had the Agreement not been so terminated.",
+      "gpt": "EXCEPT FOR THE OTHER PARTY FOR ANY SPECIAL, INCIDENTAL, INCIDENTAL, INCIDENTAL, INDIRECT, PUNITIVE OR PUNITIVE DAMAGES OR SPECIAL, INCIDENTAL, CONSEQUENTIAL",
+      "span": "",
+      "baseline": "NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN (OTHER THAN AS SET FORTH IN THE SECOND SENTENCE OF THIS SECTION 11.4), IN NO EVENT SHALL DOVA (OR ITS AFFILIATES) OR VALEANT (OR ITS AFFILIATES) BE LIABLE TO THE OTHER OR ANY OF THE OTHER PARTY'S AFFILIATES FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES (INCLUDING LOST PROFITS) SUFFERED OR INCURRED BY SUCH OTHER PARTY OR ITS AFFILIATES THAT ARISE OUT OF OR RELATE TO THIS AGREEMENT OR IN CONNECTION WITH A BREACH OR ALLEGED BREACH OF THIS AGREEMENT, WHETHER IN CONTRACT, TORT, STRICT LIABILITY OR OTHERWISE, AND REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES. THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE 12.2.1 by a Party upon written notice to the other Party in the event of a material breach of this Agreement by such other Party where such breach is not cured (if able to be cured) within [***] following such other Party's receipt of written notice of such breach (and any such termination shall become effective at the end of such [***] period unless the breaching Party has cured such breach prior to the expiration of such [***] period);"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+      "gold": "Each Party acknowledges and agrees that during the Term, it shall maintain, through purchase or self- insurance, adequate insurance, including products liability coverage and comprehensive general liability insurance, adequate to cover its obligations under this Agreement and which are consistent with normal business practices of prudent companies similarly situated.",
+      "gpt": "Each Party shall maintain insurance insurance coverage insurance insurance coverage and insurance coverage insurance coverage in the performance of this Agreement and shall be",
+      "span": "",
+      "baseline": "counterparty to each of the Third Party Agreements has not exercised or, to the knowledge of Dova, threatened in writing to exercise any termination right with respect to the applicable Third Party Agreement. Each Party shall provide reasonable written proof of the existence of such insurance to the other Party upon request. surance, life insurance, severance or termination of employment benefits, pension or profit-sharing benefits and disability benefits), payroll-related taxes or withholdings, or any governmental charges or benefits (including unemployment and disability insurance contributions or benefits and workmen's compensation contributions or benefits) that may be imposed upon or be related to the performance by Valeant or such individuals of this Agreement, all of which shall be the sole responsibility of Valeant, even if it is subsequently determined by any Governmental Authority that any such individual may be an employee or a common law employee of Dova or any of its Affiliates or is otherwise entitled to such payments and benefits."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Covenant Not To Sue\" that should be reviewed by a lawyer. Details: Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+      "gold": "During the Term, Valeant will not contest the ownership of the Dova Trademarks and Copyrights, their validity, or the validity of any registration therefor.",
+      "gpt": "The Parties agree that the Parties shall have the right to terminate this Agreement for any reason upon reasonable notice to the other Party",
+      "span": "",
+      "baseline": "8.1 Ownership of Intellectual Property. ARTICLE 8  INTELLECTUAL PROPERTY For clarity, the Parties hereby agree and acknowledge that to the extent that either Party hereto has disclosed, or in the future discloses, to the other Party any Know-How or other intellectual property of such Party or its Affiliates pursuant to this Agreement, the other Party shall not acquire any ownership rights in such Know-How or other intellectual property by virtue of this Agreement or otherwise, and as between the Parties, all ownership rights therein shall remain with the disclosing Party (or its Affiliate)."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "AMENDED AND RESTATED STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without giving effect to the",
+      "span": "",
+      "baseline": "of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]); Each such notice or document shall:     (a) if sent by hand, be deemed to have been given when delivered at the relevant address; Any notice or other document given under this Agreement shall be in writing in the English language and shall be given by hand or  sent by U.S."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "PACIRA PHARMACEUTICALS, INC.",
+      "gpt": "Party",
+      "span": "",
+      "baseline": "SIGNED for and by behalf of   )   By:  /s/ Richard DeSimone  EKR THERAPEUTICS, INC. SIGNED for and by behalf of   )   By:  /s/ David Stack  PACIRA PHARMACEUTICALS, INC. (iv) received from Third Parties who were lawfully entitled to disclose such information;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "October 15, 2009",
+      "gpt": "The initial term of this Agreement shall be governed by and construed in accordance with the laws of the State of New York.",
+      "span": "",
+      "baseline": "of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]); Commencing as of the Agreement Date, EKR shall, at its own cost  and expense, maintain and update the Transferred NDA and be responsible for all liabilities with respect to the foregoing obligations to the  extent relating to periods after the Agreement Date. costs of PPI employees related to this assistance shall be reimbursed by EKR at a rate of [**] dollars ($[**]) per hour."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "August 10, 2007",
+      "gpt": "The term of this Agreement shall be governed by and construed in accordance with the laws of the State of California without regard.",
+      "span": "",
+      "baseline": "and     (f) Any Claims related to Product sold by parties other than EKR prior or subsequent to the Effective Date. (a) The development, manufacture, sale and supply of the Product prior to the Effective Date (including Claims arising after the  Effective Date to the extent they are based on events occurring prior to the Effective Date); (g) Liabilities arising under the ICS Agreement prior to the Effective Date and subsequent to the Effective Date for Products  sold by parties other than EKR or under the direction of EKR or arising under the Transition Services and Inventory  Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "This Agreement shall commence on the Effective Date and, subject to earlier termination in accordance with the provisions of Section 16, shall continue in force for a period being the longer of fifteen (15) years from first Commercial Launch of the Product in the Territory or until  the expiration of the last valid claim in the PPI Patents covering the Product in any country of the Territory (the \"Initial Term\").",
+      "gpt": "This Agreement shall be effective on the Effective Date and shall continue for a period of five (5) years from the Effective Date",
+      "span": "",
+      "baseline": "the Initial Term and any renewal terms. Term   15.1 This Agreement shall commence on the Effective Date and, subject to earlier termination in accordance with the provisions of Section 16, shall continue in force for a period being the longer of fifteen (15) years from first Commercial Launch of the Product in the Territory or until  the expiration of the last valid claim in the PPI Patents covering the Product in any country of the Territory (the \"Initial Term\"). As used herein \"Term\" refers to the Initial Term and any renewal terms."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Renewal Term\" that should be reviewed by a lawyer. Details: What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+      "gold": "Thereafter  the term of this Agreement shall automatically renew for consecutive periods of two (2) years each.",
+      "gpt": "This Agreement shall commence on the Effective Date and shall continue in effect for a period of five (5) years thereafter (the",
+      "span": "",
+      "baseline": "the Initial Term and any renewal terms. Notwithstanding the foregoing, this  Agreement can be terminated by EKR at the end of the Initial Term by delivery of written notice to PPI at least one hundred eighty (180)  days prior to the end of the Initial Term or any renewal term. As used herein \"Term\" refers to the Initial Term and any renewal terms."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Notice Period To Terminate Renewal\" that should be reviewed by a lawyer. Details: What is the notice period required to terminate renewal?",
+      "gold": "Notwithstanding the foregoing, this  Agreement can be terminated by EKR at the end of the Initial Term by delivery of written notice to PPI at least one hundred eighty (180)  days prior to the end of the Initial Term or any renewal term.",
+      "gpt": "This Agreement shall commence on the Effective Date and shall continue for a period of five (5) years from the Effective Date.",
+      "span": "",
+      "baseline": "Either Party shall be entitled forthwith to terminate this Agreement by notice to the other if: the Initial Term and any renewal terms. (a) During the Term, in the event EKR has the right to terminate this Agreement under Section 16.1(a) - (i) hereof (the \"Step-in  Right Trigger Event\"), and EKR does not exercise its right to terminate this Agreement under such Section, EKR shall  have the option to exercise step-in rights to manufacture the Product for the remainder of the Term (the \"Step-in Right\") by  providing PPI written notice of such election within ninety (90) days after the Step-in Right Trigger Event (or such longer  period as mutually agreed by the Parties) (the \"Step-in Right Notice\");"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement and the relationship between the Parties shall be governed by, and interpreted in accordance with New  York law without regard to provisions related to conflicts of laws, and, except as provided in Section 21.2 above, the Parties agree to submit  any dispute to the exclusive jurisdiction of the federal and state courts sitting in New York.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to conflicts.",
+      "span": "",
+      "baseline": "This Bill of Sale shall be governed by, and construed in accordance with, the laws of the State of New York, without regard to  the conflicts of law principles thereof. This Agreement and the relationship between the Parties shall be governed by, and interpreted in accordance with New  York law without regard to provisions related to conflicts of laws, and, except as provided in Section 21.2 above, the Parties agree to submit  any dispute to the exclusive jurisdiction of the federal and state courts sitting in New York. This Note shall be governed by and construed in accordance with the laws of the State of New York, excluding any  conflict-of-laws rule or principle that may refer the governance, construction or interpretation of this Note to the laws of another State."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+      "gold": "EKR shall not, during [**], market, distribute or sell a Competing Product in the Territory unless during such time an A/B  rated generic product of the Product(s) is launched in such country of the Territory or in the event this Agreement is terminated or EKR  exercises its rights under Section 17.4 hereof.",
+      "gpt": "The Parties shall have the right to sell and sell the Products in the Territory in the Territory in the Territory in the Territory",
+      "span": "",
+      "baseline": "Means any [**] ([**] hours) [**] preparation (other than the Product) available in a country in the Territory  which competes or would compete directly with the Product. ns related to the Product for use in the Field in the Territory. In the event of a Party becoming aware that the exercise of either Party's rights and obligations pursuant to this  Agreement are infringing or may infringe the rights of a Third Party, it will promptly notify the other Party and provide it with such details  of the Third Party rights and the extent of the infringement as are known to it."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+      "gold": "PPI hereby grants EKR the exclusive right and license (with the right to sublicense) to use, market, promote, sell, distribute and warehouse the Products (the \"Distribution Rights\") in the Field in the Territory during the Term, as  well as to make or have made the Products anywhere in the world for import or sale in the Field in the Territory in each case, under the PPI  IP provided that PPI retains all rights necessary to manufacture and supply the Products to EKR in accordance with this Agreement and the  Supply Agreement.",
+      "gpt": "Other License Agreement",
+      "span": "",
+      "baseline": "and     (f) Any Claims related to Product sold by parties other than EKR prior or subsequent to the Effective Date. of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]); Notwithstanding anything contained in this Agreement or the Transition Services and Inventory Agreement or the  Supply Agreement in no circumstance shall either Party be liable to the other in contract, tort (including negligence or breach of statutory  duty) or otherwise howsoever, and whatever the cause thereof, for any special, indirect or consequential loss or damage of any nature  whatsoever except in the cases of fraud or intentional misconduct or in the case of PPI as a result of PPI's breach of Section 7.2.12 of the  Supply Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+      "gold": "At any time between the Agreement Date and July 1, 2015, EKR shall have the right, exercisable upon sixty (60) days prior written  notice to PPI, to terminate the Lease Term and sell the Transferred Equipment back to PPI, subject to payment by PPI to EKR within  five (5) days of such notice of $[**] in cash, which if exercised shall result in (i) an offset against the unpaid balance of principal and  interest under the Promissory Note pursuant to Section 3.20(f) below; and (ii) the termination of the Step-in Right described in  Section 17.5.",
+      "gpt": "In the event of termination of this Agreement or any part of the Products is not a material breach of this Agreement by either",
+      "span": "",
+      "baseline": "of notice of such termination. Subject to Section 18.2, the Party giving such  notice shall be excused from such of its obligations hereunder for so long as it continues to be affected by Force Majeure. (b) EKR may terminate this Agreement for convenience at any time upon [**] ([**]) days prior, written notice to PPI."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Change Of Control\" that should be reviewed by a lawyer. Details: Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+      "gold": "(iii) upon any Change of Control (as defined in Section 20.4) of PPI, by repayment to EKR in full of the balance of the  Advanced Royalty Payment not previously used for offsets, which payment shall be made to EKR by PPI within ten  (10) days after the closing date (without any conditions) of any such Change of Control.",
+      "gpt": "This Agreement shall be governed by, and construed in accordance with the laws of the State of New York, without regard to its",
+      "span": "",
+      "baseline": "Assignment and Change of Control   20.1 Assignment. 20.4 Change of Control. provided, however, that except as provided in Section 20.4 either Party may assign its rights hereunder to an  Affiliate or to any successor by merger, consolidation, sale of stock or other equity interests or the sale of substantially all of the assets of  such Party without the consent of the other Party."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": "Should there be a Change of Control of either Party resulting in the control of such Party by a Third Party which  markets or sells a Competing Product in any part of the Territory, then the rights under this Agreement may not be assigned without the  express consent of the other Party which consent shall not be unreasonably withheld.",
+      "gpt": "Either Party may terminate this Agreement without the prior written consent of the other Party; provided, however, that either Party may terminate",
+      "span": "",
+      "baseline": "Assignment and Change of Control   20.1 Assignment. Should there be a Change of Control of either Party resulting in the control of such Party by a Third Party which  markets or sells a Competing Product in any part of the Territory, then the rights under this Agreement may not be assigned without the  express consent of the other Party which consent shall not be unreasonably withheld. (b) the indemnifying Party will not, except with the consent of the indemnified Party (such consent not be unreasonably  withheld or delayed), consent to the entry of any judgment or enter into any settlement (other than for the payment of  damages by the indemnifying Party, which includes as an unconditional term a release from the claimant to the indemnified  Party from all liability in respect of all claims)."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Revenue/Profit Sharing\" that should be reviewed by a lawyer. Details: Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+      "gold": "As further consideration for the license and grant of Distribution Rights and other rights under this Agreement, EKR shall pay to PPI a royalty (\"Royalty\") equal to (a) $[**] for each [**] mg Vial of Product sold during the Term and $[**] for each [**] mg Vial of Product  sold during the Term (the \"Minimum Royalty\")  plus (b) an additional [**]% of any post Effective Date incremental price increase  implemented by EKR over the Current Base Price of $[**] for the [**] mg Vial and $[**] for the [**] mg Vial (the \"Additional Royalty\");  provided, however, that Additional Royalty shall not be payable to the extent that the sum of (i) the Minimum Royalty and Additional  Royalty payable hereunder and (ii) the Supply Price (as defined in the Supply Agreement) shall at any time during the Term exceed [**]  percent ([**]%) of the net average selling price of the Product (the \"Royalty Cap\"); provided, however, that the Royalty Cap shall be [**]  percent ([**]%) of the net average selling price of the Product during certain periods as described in Section 6.3(e) above.",
+      "gpt": "The other Party shall have the right to audit such records and records of such Party to audit such records and records of such",
+      "span": "",
+      "baseline": "In the event that a Party is required under the laws of a country or other political subdivision of competent jurisdiction to withhold any tax to the tax or revenue authorities in such jurisdiction in connection with any payment to the other Party, such amount shall  be deducted from the payment to be made by such withholding Party; In the event of a Party becoming aware that the exercise of either Party's rights and obligations pursuant to this  Agreement are infringing or may infringe the rights of a Third Party, it will promptly notify the other Party and provide it with such details  of the Third Party rights and the extent of the infringement as are known to it. provided however that such limitation  shall not apply to the extent that PPI or any PPI Indemnified Party is required to pay in excess"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+      "gold": "(d) EKR shall assign to PPI free of charge any domain name registrations it has registered pursuant to Section 8.5;",
+      "gpt": "Neither Party may assign or transfer any of its rights or obligations under this Agreement without the prior written consent of the other.",
+      "span": "",
+      "baseline": "Intellectual Property and Trademarks. No Third Party is infringing or has infringed the intellectual property rights of PPI in any of the  PPI IP or Trademarks; 13.2 Infringement of Third Party IP."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Joint Ip Ownership\" that should be reviewed by a lawyer. Details: Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?",
+      "gold": "Joint Improvements  shall be owned jointly by the Parties, and PPI's interest therein shall be licensed to EKR hereunder.",
+      "gpt": "Except as expressly provided in this Agreement, neither Party shall be liable for any loss or damage to any third party for any",
+      "span": "",
+      "baseline": "Intellectual Property and Trademarks. No Third Party is infringing or has infringed the intellectual property rights of PPI in any of the  PPI IP or Trademarks; ns related to the Product for use in the Field in the Territory."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: Does the contract contain a license granted by one party to its counterparty?",
+      "gold": "The Step-in Right shall include, without limitation, and to the extent allowable under Applicable Law, PPI's grant to EKR of  such additional license rights, rights of access, rights of observation and rights of management, direction and control, in  each case solely with respect to the manufacture and supply of Product and as reasonably necessary to enable and permit  EKR (or EKR's designee) to ensure that the supply of Product shall continue to be available to EKR under this Agreement  and the Supply Agreement; provided that EKR in exercising the Step-in Right shall not (i) unreasonably interfere with PPI's  other activities at the facilities at which the Product is manufactured, tested, labeled, stored or",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the terms of this Agreement and the rights and obligations of the Parties",
+      "span": "",
+      "baseline": "orizations held by PPI and (ii) the Trademark license granted under Section 2.3 shall continue in  effect following such termination on a perpetual basis and EKR shall be responsible for all costs associated with the maintenance of such  Trademark. The execution and entry into and exercise of the respective rights and obligations under this  Agreement including the granting of rights to the other Party pursuant to this Agreement do not, and will not conflict with,  or violate any provision of any agreement or other instrument or document to which it is Party or affect or be in conflict  with or result in the breach of or constitute a default under any such agreement, instrument or document or conflict with  any rights granted by such Party to any Third Party or breach any obligation that such Party has to any Third Party; of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]);"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Transferable License\" that should be reviewed by a lawyer. Details: Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+      "gold": "(b) obtain a confidential nondisclosure agreement with the prospective Sub-Distributor in a form acceptable to PPI, which  acceptance shall not be unreasonably withheld or delayed and containing terms at least as stringent as those terms  included in Article 11 of this Agreement;\n\n  (c) deliver to the prospective Sub-Distributor a redacted copy of this Agreement (\"Redacted Agreement\") .  Any sub- distribution agreement shall provide that such agreement is subject and subordinate to the rights of PPI under this  Agreement; and\n\n  (d) provides PPI with a copy of written sub-distribution agreement as soon as reasonably practicable after the execution  thereof by EKR.",
+      "gpt": "Each Party shall have the right to grant to the other Party a non-exclusive, non-transferable, royalty-free license to use the",
+      "span": "",
+      "baseline": "(j) Right to License. The execution and entry into and exercise of the respective rights and obligations under this  Agreement including the granting of rights to the other Party pursuant to this Agreement do not, and will not conflict with,  or violate any provision of any agreement or other instrument or document to which it is Party or affect or be in conflict  with or result in the breach of or constitute a default under any such agreement, instrument or document or conflict with  any rights granted by such Party to any Third Party or breach any obligation that such Party has to any Third Party; orizations held by PPI and (ii) the Trademark license granted under Section 2.3 shall continue in  effect following such termination on a perpetual basis and EKR shall be responsible for all costs associated with the maintenance of such  Trademark."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Irrevocable Or Perpetual License\" that should be reviewed by a lawyer. Details: Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+      "gold": "PPI Improvements shall be owned by PPI and be licensed to EKR hereunder. EKR Improvements shall be owned by EKR  and upon termination of this Agreement by PPI pursuant to Section, shall be deemed be licensed to PPI on a worldwide, non-exclusive,  irrevocable basis, at a royalty or for such other consideration as may be mutually agreed upon by the parties in writing.",
+      "gpt": "Subject to the terms and conditions of this Agreement, the license granted to the Parties hereunder shall be non-exclusive license to use",
+      "span": "",
+      "baseline": "orizations held by PPI and (ii) the Trademark license granted under Section 2.3 shall continue in  effect following such termination on a perpetual basis and EKR shall be responsible for all costs associated with the maintenance of such  Trademark. EKR Improvements shall be owned by EKR  and upon termination of this Agreement by PPI pursuant to Section, shall be deemed be licensed to PPI on a worldwide, non-exclusive,  irrevocable basis, at a royalty or for such other consideration as may be mutually agreed upon by the parties in writing. of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]);"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Post-Termination Services\" that should be reviewed by a lawyer. Details: Is a party subject to obligations after the termination or expiration of a contract, including any post-termination transition, payment, transfer of IP, wind-down, last-buy, or similar commitments?",
+      "gold": "The Step-in Right shall include, without limitation, and to the extent allowable under Applicable Law, PPI's grant to EKR of  such additional license rights, rights of access, rights of observation and rights of management, direction and control, in  each case solely with respect to the manufacture and supply of Product and as reasonably necessary to enable and permit  EKR (or EKR's designee) to ensure that the supply of Product shall continue to be available to EKR under this Agreement  and the Supply Agreement; provided that EKR in exercising the Step-in Right shall not (i) unreasonably interfere with PPI's  other activities at the facilities at which the Product is manufactured, tested, labeled, stored or",
+      "gpt": "Upon termination of this Agreement, each Party shall have the right to terminate this Agreement at any time upon thirty (30) days'",
+      "span": "",
+      "baseline": "Immediately upon notification from PPI, such post termination  sales shall cease. In the event of a Party becoming aware that the exercise of either Party's rights and obligations pursuant to this  Agreement are infringing or may infringe the rights of a Third Party, it will promptly notify the other Party and provide it with such details  of the Third Party rights and the extent of the infringement as are known to it. 13.2 Infringement of Third Party IP."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Audit Rights\" that should be reviewed by a lawyer. Details: Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+      "gold": "Such inspection shall be undertaken by an independent auditor appointed by PPI and reasonably  acceptable to EKR for the purpose of verifying the accuracy of any statement or report given by EKR to PPI and/or the amount of Royalties  due.",
+      "gpt": "The audit shall be borne by the audit of the audit and audit shall be borne by the other Party.",
+      "span": "",
+      "baseline": "Payment, Accounting, Audit Rights. In the event of a Party becoming aware that the exercise of either Party's rights and obligations pursuant to this  Agreement are infringing or may infringe the rights of a Third Party, it will promptly notify the other Party and provide it with such details  of the Third Party rights and the extent of the infringement as are known to it. Infringement of Third Party Rights  13.1 Notice of Infringement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Uncapped Liability\" that should be reviewed by a lawyer. Details: Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+      "gold": "however that such limitation shall not apply to the extent that EKR or any EKR Indemnified Party is required to pay in excess of such  amount to a third party in respect of a final judgment or order obtained by the third party or as a result of PPI's breach of Section 7.2.12 of  the Supply Agreement.",
+      "gpt": "The term of this Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard",
+      "span": "",
+      "baseline": "The execution and entry into and exercise of the respective rights and obligations under this  Agreement including the granting of rights to the other Party pursuant to this Agreement do not, and will not conflict with,  or violate any provision of any agreement or other instrument or document to which it is Party or affect or be in conflict  with or result in the breach of or constitute a default under any such agreement, instrument or document or conflict with  any rights granted by such Party to any Third Party or breach any obligation that such Party has to any Third Party; 13.2 Infringement of Third Party IP. (b) the indemnifying Party will not, except with the consent of the indemnified Party (such consent not be unreasonably  withheld or delayed), consent to the entry of any judgment or enter into any settlement (other than for the payment of  damages by the indemnifying Party, which includes as an unconditional term a release from the claimant to the indemnified  Party from all liability in respect of all claims)."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+      "gold": "Notwithstanding anything contained in this Agreement or the Transition Services and Inventory Agreement or the  Supply Agreement in no circumstance shall either Party be liable to the other in contract, tort (including negligence or breach of statutory  duty) or otherwise howsoever, and whatever the cause thereof, for any special, indirect or consequential loss or damage of any nature  whatsoever except in the cases of fraud or intentional misconduct or in the case of PPI as a result of PPI's breach of Section 7.2.12 of the  Supply Agreement.",
+      "gpt": "The initial term of this Agreement shall be [**] ([**]) years from the Effective Date of this Agreement (the",
+      "span": "",
+      "baseline": "10.9 EKR Liability Limitation. (b) the indemnifying Party will not, except with the consent of the indemnified Party (such consent not be unreasonably  withheld or delayed), consent to the entry of any judgment or enter into any settlement (other than for the payment of  damages by the indemnifying Party, which includes as an unconditional term a release from the claimant to the indemnified  Party from all liability in respect of all claims). Notwithstanding anything contained in this Agreement or the Transition Services and Inventory Agreement or the  Supply Agreement in no circumstance shall either Party be liable to the other in contract, tort (including negligence or breach of statutory  duty) or otherwise howsoever, and whatever the cause thereof, for any special, indirect or consequential loss or damage of any nature  whatsoever except in the cases of fraud or intentional misconduct or in the case of PPI as a result of PPI's breach of Section 7.2.12 of the  Supply Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+      "gold": "Such insurance shall be with a reputable insurance company and where  reasonably possible (taking into account the availability of such insurance) shall be maintained for not less than [**] ([**]) years following  the expiry or termination of this Agreement.",
+      "gpt": "The Indemnifying Party shall have the right to audit the books and records of the Product in the Territory for any reason whatsoever.",
+      "span": "",
+      "baseline": "Such insurance shall be with a reputable insurance company and where  reasonably possible (taking into account the availability of such insurance) shall be maintained for not less than [**] ([**]) years following  the expiry or termination of this Agreement. Each Party shall maintain, at its own cost, comprehensive product liability insurance, general commercial liability insurance and business interruption insurance at a level which is reasonable and customary taking into account the nature of the Product but which shall  have combined limits of not less than $[**] per occurrence. (iv) promptly repair  any repairable damage to the Transferred Equipment and (v) maintain property damage and liability insurance and insurance against  loss or damage to the Transferred Equipment as part of PPI's general liability insurance."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "ENDORSEMENT",
+      "gpt": "The laws of the State of New York (the \"Corporation\") is an independent insured on the business of the other party.",
+      "span": "",
+      "baseline": "Where this contract is administered. Contract Number: ENDORSEMENT 2) The Application attached to this contract;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "Thrivent Financial for Lutherans",
+      "gpt": "HALLOST INC.",
+      "span": "",
+      "baseline": "Where this contract is administered. Contract Number: ENDORSEMENT Nonparticipating Eligible for annual dividends Signed for Thrivent Financial for Lutherans"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "July 1, 2019",
+      "gpt": "The term of this Agreement shall be effective on the date first above written and shall continue for a period of two years.",
+      "span": "",
+      "baseline": "Effective Date: July 1, 2019 If you do not make the extra payment within 60 days from the date we notify you of your share of the deficiency, the amount will be charged as an indebtedness against the contract with interest compounded at the rate of 5% per year. Where this contract is administered."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "July 1, 2019",
+      "gpt": "October 1, 2020",
+      "span": "",
+      "baseline": "Effective Date: July 1, 2019 If you do not make the extra payment within 60 days from the date we notify you of your share of the deficiency, the amount will be charged as an indebtedness against the contract with interest compounded at the rate of 5% per year. Where this contract is administered."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": "Society membership rights and privileges cannot be transferred or assigned.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to its conflicts",
+      "span": "",
+      "baseline": "The ASSIGNMENT section is amended to include the following: Society membership rights and privileges cannot be transferred or assigned. If the solvency of the Society becomes impaired, you may be required to make an extra payment."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "INTELLECTUAL PROPERTY AGREEMENT",
+      "gpt": "GALO shall have the right to use the IPR Program, and shall not be unreasonably withheld or delayed.",
+      "span": "",
+      "baseline": "ains (those domains owned by THC related to the ERB that   4 owned by HSI related to the ERB that incorporate the mark/name HERTZ) as set forth on Schedule B, for the Interim Period, in the United States and Puerto Rico, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A. incorporate the mark/name HERTZ) as set forth on Schedule G, for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "HERC RENTALS INC.",
+      "gpt": "Party",
+      "span": "",
+      "baseline": "To effect any change, modification, alteration or amendment of this Agreement, the same must be in writing, signed by all Parties hereto. The Parties shall cooperate to protect, maintain and enforce all relevant trademark and related rights subject to this Agreement. The Parties acknowledge and affirm their respective rights in and to the relevant trademark and related rights subject to this Agreement and neither Party shall directly or indirectly attack, challenge or impair the title and related rights of the other Party during the Interim Period or any time thereafter."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "30  day of June 2016",
+      "gpt": "This Agreement shall be governed by, and construed in accordance with the laws of the State of California without regard to conflicts of",
+      "span": "",
+      "baseline": "1.2 \"Interim Period\" means a period of four (4) years commencing from the Effective Date of this Agreement. Notices are deemed properly given as follows: (a) if delivered personally, on the date delivered, (b) if delivered by a commercial overnight courier, one (1) business day after such notice is sent, and (c) if delivered by facsimile or electronic mail, on the date of transmission, with confirmation of transmission; C nor any of its affiliates or subsidiaries shall, directly or indirectly, engage in the business of renting or leasing cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) in [any country in which THC or any of its affiliates or subsidiaries rents or leases cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) as of the date of this Agreement] without THC's prior written consent, except to the extent materially consistent in type and scope with HERC's operations immediately prior to the date of this IPA."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "30  day of June 2016",
+      "gpt": "The term of this Agreement shall be for a period of five (5) years from the Effective Date and shall continue in effect",
+      "span": "",
+      "baseline": "1.2 \"Interim Period\" means a period of four (4) years commencing from the Effective Date of this Agreement. Exhibit 10.4   INTELLECTUAL PROPERTY AGREEMENT   This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30  day of June 2016 (the \"Effective Date\") among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); 2.13 Nothing in this Agreement or the other ancillary agreements thereto shall affect or limit the rights confirmed in the license effective April 1, 1998 between HSI and HERC, and the sublicense effective April 1, 1998 between HERC as Sub-Licensor and Matthews Equipment Limited and Hertz Canada Equipment Rental Partnership as Sub-Licensees, which remain in full force and effect, save and except that such license and sublicense shall not expire before the later of the expiration of the Interim Period or the final determination or resolution of the action pending as T- 409-16 in the Federal Court of Canada (including any appeals thereof)."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement and all disputes or controversies arising out of or relating to this Agreement or the transactions contemplated hereby shall be governed by, and construed in accordance with, the internal laws of the State of New York, without regard to the laws of any other jurisdiction that might be applied because of the conflicts of laws principles of the State of New York.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to conflicts.",
+      "span": "",
+      "baseline": "The paragraph headings contained in this Agreement are for reference purposes only and shall not affect in any way the meaning or interpretation of this Agreement. THC or HSI shall have the right to immediately terminate this Agreement if HERC: (i) becomes insolvent, or (ii) files a petition in bankruptcy or is adjudicated a bankrupt, or if a petition in bankruptcy is filed against HERC and not dismissed within thirty (30) days, or (iii) makes an assignment for the benefit of its creditors or an arrangement pursuant to any bankruptcy law, or (iv) discontinues its business, or (v) causes or suffers a receiver to be appointed for it or its business and such receiver has not been discharged within thirty (30) days after the date of appointment thereof   8.3 No Waiver. This Agreement and all disputes or controversies arising out of or relating to this Agreement or the transactions contemplated hereby shall be governed by, and construed in accordance with, the internal laws of the State of New York, without regard to the laws of any other jurisdiction that might be applied because"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+      "gold": "During the Interim Period, neither HERC nor any of its affiliates or subsidiaries shall, directly or indirectly, engage in the business of renting or leasing cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) in [any country in which THC or any of its affiliates or subsidiaries rents or leases cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) as of the date of this Agreement] without THC's prior written consent, except to the extent materially consistent in type and scope with HERC's operations immediately prior to the date of this IPA.",
+      "gpt": "Turray shall have the right to use the Services in the Territory and for the Services and Services to be performed by T",
+      "span": "",
+      "baseline": "WHEREAS, THC is the owner of certain non-HERTZ-formative domain names (the \"THC ERB Domains\") used by HERC with the permission of THC related to the Equipment Rental Business, as more fully set forth on Schedule H; WHEREAS, THC is the owner of certain HERTZ and HERTZ-formative domain names (the \"THC (HERTZ) ERB Domains\") used by HERC with the permission of THC related to the Equipment Rental Business, as more fully set forth on Schedule G; WHEREAS, HERC is the owner of certain US HERTZ-formative trademarks (the \"HERC (HERTZ) US ERB Trademarks\") used by HERC with the permission of HSI in connection with the Equipment Rental Business, including the trademark applications and registrations therefore as more fully set forth on Schedule D;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": "HERC may not assign, transfer, sublicense or delegate any of its rights hereunder or delegate its obligations hereunder without the prior written consent of HSI, and any such purported assignment, transfer, sublicense or delegation, in the absence of such consent, shall be void and without effect.",
+      "gpt": "Neither Party may assign this Agreement without the prior written consent of the other Party.",
+      "span": "",
+      "baseline": "The Parties acknowledge and affirm their respective rights in and to the relevant trademark and related rights subject to this Agreement and neither Party shall directly or indirectly attack, challenge or impair the title and related rights of the other Party during the Interim Period or any time thereafter. HERC may not assign, transfer, sublicense or delegate any of its rights hereunder or delegate its obligations hereunder without the prior written consent of HSI, and any such purported assignment, transfer, sublicense or delegation, in the absence of such consent, shall be void and without effect. Each Party represents, warrants, and agrees that its corporate officers executing the Agreement have been duly authorized and empowered to do so."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+      "gold": "THC will assign all right, title and interest in and to the THC ERB Domains (those domains owned by THC related to the ERB that do not incorporate the mark/name HERTZ) as set forth on Schedule H to HERC and as more fully set forth in the Domain Name Assignment attached hereto as Exhibit D.",
+      "gpt": "The license granted to T&B under this Agreement will be free from the Program and the right to use the IPA and",
+      "span": "",
+      "baseline": "2.11 In the case of the Other Intellectual Property:   2.11.1 THC and/or HSI will retain ownership and will grant a royalty-free, non-exclusive license to HERC to use such Other Intellectual Property for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A. Termination of this Agreement shall not result in the termination of any provisions herein which by their nature are meant to survive termination (including any covenants herein related to discontinuation of use of licensed intellectual property and the indemnification provisions hereof), nor shall it relieve any Party of liability for breaches of the terms hereof prior to termination. For the avoidance of doubt, the Parties agree that in the event of termination of this Agreement or the Trademark, Trade Name, Domain and Related Rights License Agreement, Section 4.4 of the Trademark, Trade Name, Domain and Related Rights License Agreement contains additional provisions related to termination of licensed intellectual property pursuant to the terms hereof that shall apply as if contained herein."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: Does the contract contain a license granted by one party to its counterparty?",
+      "gold": "THC and/or HSI will retain ownership and will grant a royalty-free, non-exclusive license to HERC to use such Other Intellectual Property for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A.",
+      "gpt": "Subject to the terms and conditions of this Agreement, the license granted to the Licensed IP Agreement in the United States and the",
+      "span": "",
+      "baseline": "2.11 In the case of the Other Intellectual Property:   2.11.1 THC and/or HSI will retain ownership and will grant a royalty-free, non-exclusive license to HERC to use such Other Intellectual Property for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A. 2.10 In the case of the use of the mark/name HERTZ in the company name Hertz Equipment Rental Corporation (HERC):   2.10.1 HSI will, subject to compliance with the terms of this Agreement, grant a royalty-free, non-exclusive worldwide license to HERC to use the mark/name HERTZ as part of company names for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A. 2.3 In the case of the HSI (HERTZ) US ERB Trademarks:   2.3.1 HSI will retain ownership and will grant a royalty-free, non-exclusive, license to HERC to use the HSI (HERTZ) US ERB Trademarks (those US trademarks   3"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+      "gold": "Such policy shall provide, in addition to other protection, protection against any and all claims, demands, and causes of action arising out of any act, omission, negligence or otherwise giving rise to a third party claim.",
+      "gpt": "The insurance policy shall be borne by AT&T in accordance with the provisions of this Agreement and shall be governed by the laws",
+      "span": "",
+      "baseline": "s Agreement or the Trademark, Trade Name, Domain and Related Rights License Agreement prior to receipt by THC and HSI of evidence of insurance. HERC shall, throughout the term of this Agreement, obtain and maintain at its own cost and expense, from a qualified AAA-rated insurance company, a standard liability insurance and business interruption policy along with advertising injury   7 HERC agrees to furnish THC and HSI Certificates of Insurance evidencing same within thirty (30) days after the execution of this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Covenant Not To Sue\" that should be reviewed by a lawyer. Details: Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+      "gold": "The Parties acknowledge and affirm their respective rights in and to the relevant trademark and related rights subject to this Agreement and neither Party shall directly or indirectly attack, challenge or impair the title and related rights of the other Party during the Interim Period or any time thereafter.",
+      "gpt": "In the event of a license to use the IP in the Field in the Field in the Territory, the Parties shall have",
+      "span": "",
+      "baseline": "2.11 In the case of the Other Intellectual Property:   2.11.1 THC and/or HSI will retain ownership and will grant a royalty-free, non-exclusive license to HERC to use such Other Intellectual Property for the Interim Period, as more fully set forth in the Trademark, Trade Name, Domain and Related Rights License Agreement attached as Exhibit A. Termination of this Agreement shall not result in the termination of any provisions herein which by their nature are meant to survive termination (including any covenants herein related to discontinuation of use of licensed intellectual property and the indemnification provisions hereof), nor shall it relieve any Party of liability for breaches of the terms hereof prior to termination. HERC shall promptly notify HSI of the use of any mark by any third party which HERC considers might be an infringement or passing off of any HERTZ or HERTZ-formative intellectual property used by or licensed to HERC pursuant   6"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "Cooperation Agreement (2014 Amendment)",
+      "gpt": "Party B",
+      "span": "",
+      "baseline": "3.4 Consultancy services related to sale and promotion of tour products; 4.1 Party A and Party B unanimously agree that they will allocate the proceeds generated from cooperation in accordance with thefollowing provisions: Cooperation Remuneration"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "Nanjing Tuniu Technology Co., Ltd.,",
+      "gpt": "Party B",
+      "span": "",
+      "baseline": "3.4 Consultancy services related to sale and promotion of tour products; 3.5 Other services as agreed by the Parties. The Parties agree and confirm that this Agreement shall constitute all understanding, interpretation and intentions of the Parties in respect of the cooperative business."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "January 24, 2014",
+      "gpt": "This Agreement shall be effective on the date of the date first written above and shall continue in effect for the purposes of this",
+      "span": "",
+      "baseline": "Party A and Party B agree and confirm that the term of cooperation under this Agreement shall commence from the execution date hereof and end on the expiration date of the operation term of Party B (\"Term of Cooperation\"). 12.1 This Agreement shall take effect as of the date when the authorized representatives of the Parties sign hereon. In witness whereof, this Agreement has been executed by the duly authorized representatives of the Parties on the date first mentioned above."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "January 24, 2014",
+      "gpt": "This Agreement shall be effective on the date of the execution of this Agreement and shall continue in effect for a period of time",
+      "span": "",
+      "baseline": "Party A and Party B agree and confirm that the term of cooperation under this Agreement shall commence from the execution date hereof and end on the expiration date of the operation term of Party B (\"Term of Cooperation\"). 12.1 This Agreement shall take effect as of the date when the authorized representatives of the Parties sign hereon. In witness whereof, this Agreement has been executed by the duly authorized representatives of the Parties on the date first mentioned above."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "Party A and Party B agree and confirm that the term of cooperation under this Agreement shall commence from the execution date hereof and end on the expiration date of the operation term of Party B (\"Term of Cooperation\").",
+      "gpt": "This Agreement shall be effective on the date first written above and shall continue in effect for the purposes of this Agreement and shall",
+      "span": "",
+      "baseline": "Party A and Party B agree and confirm that the term of cooperation under this Agreement shall commence from the execution date hereof and end on the expiration date of the operation term of Party B (\"Term of Cooperation\"). 6.1 Prior to the expiration of the Term of Cooperation , this Agreement shall only be terminated upon occurrence of the followingcircumstances: 12.1 This Agreement shall take effect as of the date when the authorized representatives of the Parties sign hereon."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement shall be governed by and interpreted pursuant to the laws of the People's Republic of China that are promulgated and are publicly available, provided that the general international business practices shall apply if the laws of the People's Republic of China that are promulgated and are publicly available do not involve any matter in relation to this Agreement.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to conflicts.",
+      "span": "",
+      "baseline": "The Parties agree and confirm that this Agreement shall constitute all understanding, interpretation and intentions of the Parties in respect of the cooperative business. 12.2 The rights and obligations of each Party under this Agreement shall not be transferred, except for the transfer by Party B to its affiliates. This Agreement shall be taken as an amendment and restatement of the Original Cooperation Agreement and supersede the Original Cooperation Agreement in all respects."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+      "gold": "Party A irrevocably undertakes that, without Party B's consent, Party A shall not conduct any other business or make any commercial arrangement, including without limitation being engaged in or otherwise participating in any commercial activities and businesses independently or together with any other person or entity, nor shall it carry out any activities that may be competitive with or cause adverse effect to Party B's business.",
+      "gpt": "Party B is not a Party to this Agreement or any Party hereto, and Party B shall be entitled to recover damages and",
+      "span": "",
+      "baseline": "Party B is a limited liability company incorporated under the laws of the People's Republic of China, mainly engaged in research and development of computer software technology, technology transfer, technical consultancy and technical services, computer technology training, technical services and business consultancy services in relation to the internet-based sale and promotion of tour products. The non-breaching Party shall waive the right to request termination of this Agreement it may have according to any applicable laws as a result of the violation acts committed by the breaching Party. 8.2 The demand for liquidated damages and specific performance in respect of any breach during the Term of Cooperation are all remedies that the non-breaching Party shall have under this Agreement."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+      "gold": "Party A irrevocably undertakes that Party A will take Party B as its exclusive and sole partner to provide the business consultancy and technical services as well as technical consultancy to Party A and its subsidiaries",
+      "gpt": "Party B shall provide Party with the written notice of such services to Party B and Party B shall have the right to terminate",
+      "span": "",
+      "baseline": "3.5 Other services as agreed by the Parties. The Parties agree that the subsidiaries of Party A may otherwise enter into an agreement with Party B in respect of Party B's Services in accordance with this Agreement. 3.4 Consultancy services related to sale and promotion of tour products;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+      "gold": "Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, bysending a written notice to Party A but Party A may not terminate or rescind this Agreement;",
+      "gpt": "This Agreement shall be effective on the date of termination by Party A upon the expiration of the term of this Agreement by Party",
+      "span": "",
+      "baseline": "6.1.1 Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, bysending a written notice to Party A but Party A may not terminate or rescind this Agreement; Party A shall cause its subsidiaries to accept Party B's Services. 6.1.2 One Party requests to terminate this Agreement when the other Party is declared bankrupt in accordance with the laws;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": "The rights and obligations of each Party under this Agreement shall not be transferred, except for the transfer by Party B to its affiliates.",
+      "gpt": "Party B agrees to provide Party A with the written consent of Party B to provide the Services Services to Party B and Party",
+      "span": "",
+      "baseline": "6.1.1 Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, bysending a written notice to Party A but Party A may not terminate or rescind this Agreement; Party A agrees that Party B may, at its own discretion, provide the aforementioned Party B's Services to Party A and its subsidiaries, or purchase the required services from any third party and provide the services to Party A and its subsidiaries. 3.4 Consultancy services related to sale and promotion of tour products;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+      "gold": "The Parties agree that any and all intellectual property researched and developed, created and invented by the Parties (including their employees) in the course of performance of this Agreement shall be owned by Party B. For the purpose of this Article 12.3, \"Intellectual Property\" means the patent, patent application right, trademark, service mark, logo, image, trade name, internet domain name, design right, copyright (including copyright of computer software) and moral rights, database right, right of semiconductor design drawing, utility model, proprietary technology and other intellectual property that are registered and unregistered including those that have applied for registration, as well as all other rights or protection methods with same or similar effect on a global scope.",
+      "gpt": "The Parties agree that the Parties shall be permitted to assign and transfer all of the rights and obligations under this Agreement to be",
+      "span": "",
+      "baseline": "12.3 The Parties agree that any and all intellectual property researched and developed, created and invented by the Parties (including their employees) in the course of performance of this Agreement shall be owned by Party B. For the purpose of this Article 12.3, \"Intellectual Property\" means the patent, patent application right, trademark, service mark, logo, image, trade name, internet domain name, design right, copyright (including copyright of computer software) and moral rights, database right, right of semiconductor design drawing, utility model, proprietary technology and other intellectual property that are registered and unregistered including those that have applied for registration, as well as all other rights or protection methods with same or similar effect on a global scope. 3.4 Consultancy services related to sale and promotion of tour products;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+      "gold": "Notwithstanding the foregoing provisions, neither Party shall be responsible to the other Party in respect of any indirect loss or damage caused hereunder.",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of California without regard to its conflicts.",
+      "span": "",
+      "baseline": "3.4 Consultancy services related to sale and promotion of tour products; If both Parties breach this Agreement, they shall each assume their own liabilities for breach respectively. Party B is a limited liability company incorporated under the laws of the People's Republic of China, mainly engaged in research and development of computer software technology, technology transfer, technical consultancy and technical services, computer technology training, technical services and business consultancy services in relation to the internet-based sale and promotion of tour products."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Details: Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+      "gold": "Except as otherwise agreed hereunder, if Party A or its subsidiaries fail to pay the Service Fee in full on schedule according to provisions of Article 4.1 and Article 4.2, then Party A or its subsidiaries shall, in addition to the continuance of the payment of Service Fee in full, it shall pay Party B the liquidated damages at a daily interest rate of 0.03% in respect of the outstanding Service Fee.",
+      "gpt": "The Service Fee shall be paid by Party B upon the end of the Service Fee and shall be paid by Party B.",
+      "span": "",
+      "baseline": "4.3 Except as otherwise agreed hereunder, if Party A or its subsidiaries fail to pay the Service Fee in full on schedule according to provisions of Article 4.1 and Article 4.2, then Party A or its subsidiaries shall, in addition to the continuance of the payment of Service Fee in full, it shall pay Party B the liquidated damages at a daily interest rate of 0.03% in respect of the outstanding Service Fee. 8.2 The demand for liquidated damages and specific performance in respect of any breach during the Term of Cooperation are all remedies that the non-breaching Party shall have under this Agreement. 6.2.1 If this Agreement is terminated according to the aforementioned Article 6.1.1, neither Party shall assume any obligations or liabilities to the other Party as of the termination hereof, unless as otherwise agreed by the Parties, provided that the liabilities for breach occurring prior to the termination shall not be exempted;"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+      "gold": "Promotion Agreement",
+      "gpt": "This Agreement shall be governed by and construed in accordance with the laws of the Company.",
+      "span": "",
+      "baseline": "The Company Site and the Company's related operations must comply with the following performance standards throughout the Term NEITHER PARTY WILL BE LIABLE FOR ANY SPECIAL,           INDIRECT, CONSEQUENTIAL OR INCIDENTAL DAMAGES ARISING OUT OF OR           RELATED TO THIS AGREEMENT, HOWEVER CAUSED AND ON ANY THEORY OF           LIABILITY (INCLUDING NEGLIGENCE), AND EVEN IF SUCH PARTY HAS BEEN           ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. hat the foregoing will not prevent CNET from      displaying text links and other references to Competing Computer Products      Retailers as reasonably necessary to provide appropriate editorial and      search related services on the CNET Sites."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+      "gold": "CNET",
+      "gpt": "Co-Host",
+      "span": "",
+      "baseline": "This           Agreement may not be amended except in writing signed by both parties. 9.3  Relationship of Parties. Accordingly, the parties hereby agree as follows:"
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+      "gold": "January 26, 1998",
+      "gpt": "This Agreement shall be effective on the date of termination by either party without the prior written consent of the other party.",
+      "span": "",
+      "baseline": "The term of this Agreement (the \"Term\") will begin on      February 1, 1998 and end on the first anniversary of the date of this      Agreement; NEITHER PARTY WILL BE LIABLE FOR ANY SPECIAL,           INDIRECT, CONSEQUENTIAL OR INCIDENTAL DAMAGES ARISING OUT OF OR           RELATED TO THIS AGREEMENT, HOWEVER CAUSED AND ON ANY THEORY OF           LIABILITY (INCLUDING NEGLIGENCE), AND EVEN IF SUCH PARTY HAS BEEN           ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN WITNESS WHEREOF, the parties have caused this Agreement to be executed by their duly authorized representatives as of the date first written above."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective\u00a0",
+      "gold": "The term of this Agreement (the \"Term\") will begin on      February 1, 1998 and end on the first anniversary of the date of this      Agreement; provided that (a) either party may terminate this Agreement,      effective at any time after the first three\n\n       months of the Term, by giving 30 days' written notice of termination to the      other party, and (b) either party may terminate this Agreement at any time      by giving written notice of termination to the other party, if the other      party commits a material breach of its obligations hereunder that is not      cured within 30 days after notice thereof from the non-breaching party.",
+      "gpt": "The term of this Agreement shall be effective on the date of termination by either party upon the expiration of the Term.",
+      "span": "",
+      "baseline": "provided that (a) either party may terminate this Agreement,      effective at any time after the first three The term of this Agreement (the \"Term\") will begin on      February 1, 1998 and end on the first anniversary of the date of this      Agreement; IN WITNESS WHEREOF, the parties have caused this Agreement to be executed by their duly authorized representatives as of the date first written above."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+      "gold": "The term of this Agreement (the \"Term\") will begin on      February 1, 1998 and end on the first anniversary of the date of this      Agreement; provided that (a) either party may terminate this Agreement,      effective at any time after the first three\n\n       months of the Term, by giving 30 days' written notice of termination to the      other party, and (b) either party may terminate this Agreement at any time      by giving written notice of termination to the other party, if the other      party commits a material breach of its obligations hereunder that is not      cured within 30 days after notice thereof from the non-breaching party.",
+      "gpt": "The term of this Agreement shall commence on the Effective Date and shall continue for a period of five (5) years (the",
+      "span": "",
+      "baseline": "The term of this Agreement (the \"Term\") will begin on      February 1, 1998 and end on the first anniversary of the date of this      Agreement; th this Agreement following                  the Term (notwithstanding the termination or expiration of the                  Term) until the required number of Retail Impressions has been                  delivered. Term and Termination."
+    },
+    {
+      "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+      "gold": "This Agreement will be construed in accordance with           and governed by the laws of the State of California, without regard to           principles of  conflicts of law.",
+      "gpt": "The parties shall have the right to audit the books and records of the other party in the United States of America, including",
+      "span": "",
+      "baseline": "This Agreement will be construed in accordance with           and governed by the laws of the State of California, without regard to           principles of  conflicts of law. ia, without regard to           principles of  conflicts of law. hat the foregoing will not prevent CNET from      displaying text links and other references to Competing Computer Products      Retailers as reasonably necessary to provide appropriate editorial and      search related services on the CNET Sites."
+    }
+  ]
+}
